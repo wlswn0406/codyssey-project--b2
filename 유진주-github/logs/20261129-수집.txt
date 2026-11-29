@@ -1,0 +1,34 @@
+[수집 파이프라인 실행] 2026-11-29 12:22:06
+---
+[TITLE] EU, AI 등 핵심 기술 지분 투자 펀드 추진…양자법 제안 - AI 매터스
+[LINK] https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FMktkUE9rcEh6VzYtZmtrOGpqVy1HQzl0TldwXzJlaFZfeGZWRDVLcFlRNkIybmpoYTZaQlh0dldIN3E5WTBwb0NDa2x2M2JVc1ppMg?oc=5
+[PUBLISHED] Fri, 27 Nov 2026 07:06:12 GMT
+[SUMMARY]
+EU, AI 등 핵심 기술 지분 투자 펀드 추진…양자법 제안&nbsp;&nbsp;AI 매터스
+---
+[TITLE] 아셴브레너의 헤지펀드, 3분기 65% 손실···“초지능 AI가 엔비디아·MS·테슬라 경쟁력 흔들 수도” - Benzinga
+[LINK] https://news.google.com/rss/articles/CBMiugJBVV95cUxNWUdJVFJqUWR2YVFPN3NSRmxjVF9jTGFBSHF1enpmZUxSaUxFYnFLcEt4aW9YQ2lQT3E0ZkU1dVJDbVJ3V3ZvSlVNeWs0U3p3NnhnajRyVURQRjVlLWFlTVRteDNYLXd6NnNvYktGbThMZEhvMXQtVDFIZFFnQjkyMFphV0MxMWRaakc2NGJpZXRsQnljNGIyMUZLWnlxYUxvUUExY2NjS01xU0oydm81TWZZQTd4NTlpQ1hfV05GNUtuMGhweVVZUlYyTXNaUkhBNjVGb0pSNk41YTB5ZDBiQWZJWjNUMjBOQUpTQ3pNaWU0WmpRVkJIemN5Um05QS13bE9rMWQ2Rlc1c1NVME9CXy1WbWJIRHdLcXFhMnRoLWkyUGRhaUJMNDVTUHhDUjlDMGVWeDc3ZTRxdw?oc=5
+[PUBLISHED] Fri, 27 Nov 2026 01:56:56 GMT
+[SUMMARY]
+아셴브레너의 헤지펀드, 3분기 65% 손실···“초지능 AI가 엔비디아·MS·테슬라 경쟁력 흔들 수도”&nbsp;&nbsp;Benzinga
+---
+[TITLE] Anthropic denies that Claude is ‘trained to sabotage work’
+[LINK] https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/
+[PUBLISHED] Sat, 28 Nov 2026 20:45:00 +0000
+[SUMMARY]
+Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.
+---
+[TITLE] OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’
+[LINK] https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/
+[PUBLISHED] Sat, 28 Nov 2026 17:46:47 +0000
+[SUMMARY]
+After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.
+---
+[TITLE] Sakana AI’s CEO says its homegrown models are about more than Japan’s national security
+[LINK] https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/
+[PUBLISHED] Sat, 28 Nov 2026 14:00:00 +0000
+[SUMMARY]
+Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.
+---
+[수집 오류] https://venturebeat.com/category/ai/feed/ - 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/
+---

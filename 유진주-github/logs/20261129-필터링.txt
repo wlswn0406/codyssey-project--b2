@@ -1,0 +1,18 @@
+[평가 오류] https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FMktkUE9rcEh6VzYtZmtrOGpqVy1HQzl0TldwXzJlaFZfeGZWRDVLcFlRNkIybmpoYTZaQlh0dldIN3E5WTBwb0NDa2x2M2JVc1ppMg?oc=5 - API 호출 실패: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+---
+[LINK] https://news.google.com/rss/articles/CBMiugJBVV95cUxNWUdJVFJqUWR2YVFPN3NSRmxjVF9jTGFBSHF1enpmZUxSaUxFYnFLcEt4aW9YQ2lQT3E0ZkU1dVJDbVJ3V3ZvSlVNeWs0U3p3NnhnajRyVURQRjVlLWFlTVRteDNYLXd6NnNvYktGbThMZEhvMXQtVDFIZFFnQjkyMFphV0MxMWRaakc2NGJpZXRsQnljNGIyMUZLWnlxYUxvUUExY2NjS01xU0oydm81TWZZQTd4NTlpQ1hfV05GNUtuMGhweVVZUlYyTXNaUkhBNjVGb0pSNk41YTB5ZDBiQWZJWjNUMjBOQUpTQ3pNaWU0WmpRVkJIemN5Um05QS13bE9rMWQ2Rlc1c1NVME9CXy1WbWJIRHdLcXFhMnRoLWkyUGRhaUJMNDVTUHhDUjlDMGVWeDc3ZTRxdw?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[평가 오류] https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[LINK] https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/
+[STATUS] SKIP (Score: 0)
+---
+[평가 오류] https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/
+[STATUS] SKIP (Score: Scrape Error)
+---
