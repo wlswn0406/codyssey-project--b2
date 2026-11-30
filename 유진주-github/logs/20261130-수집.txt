@@ -1,0 +1,40 @@
+[수집 파이프라인 실행] 2026-11-30 12:49:17
+---
+[TITLE] 'AI' 대신 'SI' 쓰자는 트럼프, 미 증권거래위 통해 기업 압박 - MBC 뉴스
+[LINK] https://news.google.com/rss/articles/CBMidEFVX3lxTE96QWFOVnBIRWRxLUVkb1lLYTJvVzlEY0hEZUxmdFU0ajRzaFFaUkZFRmdQSkIyRklzMll3QmxwM2xESmd4My1SVmduQmJTRVBuaFdKTEFBVXcyQ3B0RlpxVXlGWDlqRmpqRFItZzBEdXI1RzFv0gF0QVVfeXFMUG93eGdaemxfeDhrenB3UGJpbEZMcjltTm9fRFBQY3BVX1M1Q2lKbnJDeDV3c3dMUXFlbGhnSFhJcUN0NzhQRTRYY2hxc1lFVkpPYVZ0VnpOcW1OZGhEdDQtNmJTM3VfZ1V6dlRZSDFxV2FLb3g?oc=5
+[PUBLISHED] Sun, 29 Nov 2026 18:00:58 GMT
+[SUMMARY]
+'AI' 대신 'SI' 쓰자는 트럼프, 미 증권거래위 통해 기업 압박&nbsp;&nbsp;MBC 뉴스
+---
+[TITLE] 'AI' 대신 'SI' 쓰자는 트럼프, 美증권거래위 통해 기업 압박 - 연합뉴스
+[LINK] https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MM0xoczdROHlqVndMMnoxVW1tNm9SNlNLY2swRFU3Y2F5Y1BWaHZKV2tvaTlvVEpreElTUHRHNmkzV3EzMWVPNTBoYV9ZbXlSSGlqamMyaE9TRUXSAWBBVV95cUxPSWVvRnNsUWRaMkVGeF8tRFQ4R2hhTGp6em5tUldyUmtZaVpYTzdIekV4R3VPeFpPOFROTWZwelAtMEE3N25fVXVQWWFBcnpUeEJQWS1hYjA1ZUZEaC1ZajU?oc=5
+[PUBLISHED] Sun, 29 Nov 2026 15:43:30 GMT
+[SUMMARY]
+'AI' 대신 'SI' 쓰자는 트럼프, 美증권거래위 통해 기업 압박&nbsp;&nbsp;연합뉴스
+---
+[TITLE] [칼럼 - 이규철] AI교과서(97) - 인공지능 AI란? - 유스연합
+[LINK] https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Pd00yNFNDcUNrUWVmaXhYeGd3WUJqaW5CclZNU3dnaHhfZW5Zc05ESllPbGRVUmZuT2lRUDZ0ODhoaVNGRXQyNWhJZ2FDbUhYWEc0?oc=5
+[PUBLISHED] Mon, 30 Nov 2026 03:09:33 GMT
+[SUMMARY]
+[칼럼 - 이규철] AI교과서(97) - 인공지능 AI란?&nbsp;&nbsp;유스연합
+---
+[TITLE] [로드픽] 트럼프, AI 대신 'SI(초지능)' 쓰라며 SEC 압박…민간 용어까지 바꾸나 - 뉴스로드
+[LINK] https://news.google.com/rss/articles/CBMibEFVX3lxTE0tOTFBSGdzOUo3dTlKQ0tqMzdLdExIc1pCQldldm1RU1Y4dU9aV2dNc2NGck40OC1vNm1uZ3Vta1gwc2stWnNDTksxSVczTVI5ZGVBMDAtamJVUmJCLWJUX3BWdHQ2QUp0RDFaRtIBb0FVX3lxTE5yX1V4RkVxOHczOUVjVXhZUGR6Sm9NNW1oVkdGb1I2Y3F6blZQa3E4R0JJaGVIZV9KMzdoVWdKNnFMTzhyV3FMeFdSLTQ0UHFIMDFxUmwwSF83Z0hCbnBJX2JWanp4cW1VRjVLWXFkMA?oc=5
+[PUBLISHED] Sun, 29 Nov 2026 23:40:32 GMT
+[SUMMARY]
+[로드픽] 트럼프, AI 대신 'SI(초지능)' 쓰라며 SEC 압박…민간 용어까지 바꾸나&nbsp;&nbsp;뉴스로드
+---
+[TITLE] 트럼프, 기업 공시에도 'AI' 대신 'SI' 압박…"SEC가 사용 의무화할 것" - 파이낸셜뉴스
+[LINK] https://news.google.com/rss/articles/CBMiWkFVX3lxTE84RkRoeVBFR0tUR2Z4T0wwVTFrVFBxUW5NbjVJQW1CRXloSUtKZzNNM29MUEtiTkxRRS1UcGx5eFN6alJPa2pWb1NvaEp3LUZJa25VYkpsYThwdw?oc=5
+[PUBLISHED] Sun, 29 Nov 2026 16:25:07 GMT
+[SUMMARY]
+트럼프, 기업 공시에도 'AI' 대신 'SI' 압박…"SEC가 사용 의무화할 것"&nbsp;&nbsp;파이낸셜뉴스
+---
+[TITLE] Whatever you do with AI, don’t use it to secretly record your dates
+[LINK] https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/
+[PUBLISHED] Sun, 29 Nov 2026 21:29:31 +0000
+[SUMMARY]
+A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.
+---
+[수집 오류] https://venturebeat.com/category/ai/feed/ - 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/
+---
