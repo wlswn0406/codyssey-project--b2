@@ -1,0 +1,65 @@
+[LINK] https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQTUpQckdBYV85ZGFqZFpzdnUwMDAxOTZBaGk5MEdSQ3N2NWh5LWR5bDIxOVJ6bnhwVmh3UWdpSTl1ODQ4OEo0UzJKQ1g0Tmt3Rm1faFJoWEFjX3pWM3lj?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wdTZLQ19nTGZPN1V1bERQQ0xzYl9HX1RwZ1lEU0FVNHVfXzlqNHRmVHJMUjBLSUR4MWNYWkJRSjhoWVdEM1laUGh5MjZwQ0lUd3A3NlB5VWRUM281REFj?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/
+[STATUS] SKIP (Score: 6)
+---
+[LINK] https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/
+[STATUS] SKIP (Score: 6)
+---
+[평가 오류] https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[평가 오류] https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[LINK] https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/
+[STATUS] SKIP (Score: 6)
+---
+[LINK] https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/
+[STATUS] SKIP (Score: 0)
+---
+[평가 오류] https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[평가 오류] https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[LINK] https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/
+[STATUS] SKIP (Score: 0)
+---
+[평가 오류] https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[평가 오류] https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[LINK] https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/
+[STATUS] SKIP (Score: 6)
+---
+[평가 오류] https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/
+[STATUS] SKIP (Score: Scrape Error)
+---

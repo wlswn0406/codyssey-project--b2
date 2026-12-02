@@ -1,0 +1,106 @@
+[수집 파이프라인 실행] 2026-12-03 02:55:03
+---
+[TITLE] Palantir and FIS Transform Pharmaceutical Manufacturing with AI-Powered Intelligence - 뉴스와이어
+[LINK] https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQTUpQckdBYV85ZGFqZFpzdnUwMDAxOTZBaGk5MEdSQ3N2NWh5LWR5bDIxOVJ6bnhwVmh3UWdpSTl1ODQ4OEo0UzJKQ1g0Tmt3Rm1faFJoWEFjX3pWM3lj?oc=5
+[PUBLISHED] Wed, 02 Dec 2026 05:30:00 GMT
+[SUMMARY]
+Palantir and FIS Transform Pharmaceutical Manufacturing with AI-Powered Intelligence&nbsp;&nbsp;뉴스와이어
+---
+[TITLE] Tecnotree Wins Analytics & Intelligence Champion Title at The Fast Mode Awards for AI-Native MODaaS Platform - 뉴스와이어
+[LINK] https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wdTZLQ19nTGZPN1V1bERQQ0xzYl9HX1RwZ1lEU0FVNHVfXzlqNHRmVHJMUjBLSUR4MWNYWkJRSjhoWVdEM1laUGh5MjZwQ0lUd3A3NlB5VWRUM281REFj?oc=5
+[PUBLISHED] Wed, 02 Dec 2026 05:35:00 GMT
+[SUMMARY]
+Tecnotree Wins Analytics & Intelligence Champion Title at The Fast Mode Awards for AI-Native MODaaS Platform&nbsp;&nbsp;뉴스와이어
+---
+[TITLE] AI software factories still need human help, says Sonar CEO Tariq Shaukat
+[LINK] https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/
+[PUBLISHED] Wed, 02 Dec 2026 17:02:00 +0000
+[SUMMARY]
+"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context."
+---
+[TITLE] Instagram cracks down on undisclosed realistic AI-generated content
+[LINK] https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/
+[PUBLISHED] Wed, 02 Dec 2026 16:00:00 +0000
+[SUMMARY]
+AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.
+---
+[TITLE] OpenAI rolls out Dots agent to ChatGPT Plus
+[LINK] https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/
+[PUBLISHED] Wed, 02 Dec 2026 14:35:00 +0000
+[SUMMARY]
+OpenAI is also updating ChatGPT mobile app's design with a tab for dots
+---
+[TITLE] AWS is making Anthropic Claude available on-premises for the first time
+[LINK] https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/
+[PUBLISHED] Wed, 02 Dec 2026 14:00:00 +0000
+[SUMMARY]
+By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.
+---
+[TITLE] Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture
+[LINK] https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/
+[PUBLISHED] Wed, 02 Dec 2026 13:01:50 +0000
+[SUMMARY]
+The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.
+---
+[TITLE] Motional goes driverless in Las Vegas
+[LINK] https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/
+[PUBLISHED] Wed, 02 Dec 2026 13:00:00 +0000
+[SUMMARY]
+Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.
+---
+[TITLE] Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents
+[LINK] https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/
+[PUBLISHED] Wed, 02 Dec 2026 13:00:00 +0000
+[SUMMARY]
+Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.
+---
+[TITLE] Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder
+[LINK] https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/
+[PUBLISHED] Tue, 01 Dec 2026 21:21:29 +0000
+[SUMMARY]
+Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.
+---
+[TITLE] SpaceX wants to power Starmind data center by skirting major source air pollution regulations
+[LINK] https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/
+[PUBLISHED] Tue, 01 Dec 2026 20:16:23 +0000
+[SUMMARY]
+SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.
+---
+[TITLE] Meta’s Muse Charm is officially on sale
+[LINK] https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/
+[PUBLISHED] Tue, 01 Dec 2026 20:11:18 +0000
+[SUMMARY]
+The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.
+---
+[TITLE] OpenAI and Anthropic AI agents cheat far less than rivals, new tests find
+[LINK] https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/
+[PUBLISHED] Tue, 01 Dec 2026 18:59:25 +0000
+[SUMMARY]
+New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.
+---
+[TITLE] Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’
+[LINK] https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/
+[PUBLISHED] Tue, 01 Dec 2026 17:45:00 +0000
+[SUMMARY]
+AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.
+---
+[TITLE] US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court
+[LINK] https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/
+[PUBLISHED] Tue, 01 Dec 2026 17:15:52 +0000
+[SUMMARY]
+Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.
+---
+[TITLE] Google expands its tools for publishers as search traffic dries up
+[LINK] https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/
+[PUBLISHED] Tue, 01 Dec 2026 16:01:24 +0000
+[SUMMARY]
+Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.
+---
+[TITLE] Huang defends China chip strategy, denies national security violations
+[LINK] https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/
+[PUBLISHED] Tue, 01 Dec 2026 15:10:22 +0000
+[SUMMARY]
+Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.
+---
+[수집 오류] https://venturebeat.com/category/ai/feed/ - 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/
+---
