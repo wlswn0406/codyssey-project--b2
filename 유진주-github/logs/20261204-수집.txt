@@ -1,0 +1,88 @@
+[수집 파이프라인 실행] 2026-12-04 06:53:25
+---
+[TITLE] 이탈리아 인공지능연구소, '피지컬 AI 연구센터' 출범…산업용 로봇 지능 고도화 추진 - 로봇신문
+[LINK] https://news.google.com/rss/articles/CBMibEFVX3lxTE1RRDBGXzV1N2dqNFdRUUZBMll1UlJHZ043ZFlLT05VaExkZnFQcjBNc1ZGSDlqTWVLdlhzOVFxM2NnSndEakQ5dkJteHhCUFZ2REc0aXZZZ3hmdGE4ZlhITThSS0kzaVJUZXNLVA?oc=5
+[PUBLISHED] Thu, 03 Dec 2026 15:00:44 GMT
+[SUMMARY]
+이탈리아 인공지능연구소, '피지컬 AI 연구센터' 출범…산업용 로봇 지능 고도화 추진&nbsp;&nbsp;로봇신문
+---
+[TITLE] NCCN Adds Artificial Intelligence (AI) Searching to Online Cancer Care Guidance - KIPOST
+[LINK] https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTem5SUW4tY3Zpc3c0WV9HNGRYS1BfU2lqNVltX0ltQ01qWl81UVl3anE5R09UOGQ1YVBDSnpWbDJOMzZYLTlfUG9qblE0ZjdJbGxBS21YZkZmRkpsUXR1T3lxem9WbmNZ0gFsQVVfeXFMUHVGM0NQenFSczhLOE5JcmJGNFNWcVVvd0gtYkxMQkV1Qm1wd2Z3Z2N6eFhXMWJCUWRtSnFDZG4tR0VFQm85YTdCWVA5SUNWNUU4MmFmRW53SnNDSGFXbUFjNkNCZm9DT0NlY1Ut?oc=5
+[PUBLISHED] Tue, 01 Dec 2026 14:35:00 GMT
+[SUMMARY]
+NCCN Adds Artificial Intelligence (AI) Searching to Online Cancer Care Guidance&nbsp;&nbsp;KIPOST
+---
+[TITLE] 대형 AI가 소형 모델에 기억하는 법 가르친다…MIT·카네기멜런대, 새로운 로봇 기억 기술 ‘워크스페이스 모델’ 개발 - 인공지능신문
+[LINK] https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05SnpGMFVnUGs3RFlxU1FjU3VQQV9RYnNuY2ZiRTkxUUtMNWNqSkQ2MXhkRjA1TDZzamF0eW5LcGdaQWNPSlBzanF3VmFDM25zR2NHUG5Wam5CZ0FIdHRDLXRNZUdMdlE?oc=5
+[PUBLISHED] Thu, 03 Dec 2026 02:05:12 GMT
+[SUMMARY]
+대형 AI가 소형 모델에 기억하는 법 가르친다…MIT·카네기멜런대, 새로운 로봇 기억 기술 ‘워크스페이스 모델’ 개발&nbsp;&nbsp;인공지능신문
+---
+[TITLE] 사람처럼 객체 관계를 이해하는 인공지능 개발...MIT AI연구소, '시각적 관계 작성 방법' 머신러닝 플랫폼 오픈소스로 공개 - 인공지능신문
+[LINK] https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkTnJZLUU2UWdQMDFycUZaWFNSWktzdllxLUhlN29LTmhWWnlYZ1ZXOFpQR1gyd1lPY3lIUmJKQ3lTOU9JeWF2Q3BEaDJzT295M2w3dmYtd3c3dFFQcVlaYUk0S1YxQW8?oc=5
+[PUBLISHED] Mon, 30 Nov 2026 08:00:00 GMT
+[SUMMARY]
+사람처럼 객체 관계를 이해하는 인공지능 개발...MIT AI연구소, '시각적 관계 작성 방법' 머신러닝 플랫폼 오픈소스로 공개&nbsp;&nbsp;인공지능신문
+---
+[TITLE] The most important indicator in AI hasn’t turned red yet
+[LINK] https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/
+[PUBLISHED] Thu, 03 Dec 2026 19:59:55 +0000
+[SUMMARY]
+Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.
+---
+[TITLE] Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling
+[LINK] https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/
+[PUBLISHED] Thu, 03 Dec 2026 19:52:11 +0000
+[SUMMARY]
+Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.
+---
+[TITLE] ‘The board did not ask me to leave,’ Jensen Huang says
+[LINK] https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/
+[PUBLISHED] Thu, 03 Dec 2026 17:36:34 +0000
+[SUMMARY]
+Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.
+---
+[TITLE] Huang explains why Nvidia banned Megaspeed in June 2025
+[LINK] https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/
+[PUBLISHED] Thu, 03 Dec 2026 16:40:08 +0000
+[SUMMARY]
+Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.
+---
+[TITLE] Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup
+[LINK] https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/
+[PUBLISHED] Thu, 03 Dec 2026 16:27:49 +0000
+[SUMMARY]
+Aikido's revenue has grown 400% in 10 months to about $100 million.
+---
+[TITLE] Dew’s new web browser is an Arc alternative with AI agents
+[LINK] https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/
+[PUBLISHED] Thu, 03 Dec 2026 15:17:42 +0000
+[SUMMARY]
+Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.
+---
+[TITLE] Amid reorganization, Automattic buys an AI design tool for WordPress
+[LINK] https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/
+[PUBLISHED] Thu, 03 Dec 2026 14:20:33 +0000
+[SUMMARY]
+Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.
+---
+[TITLE] OpenAI reverses Cursor cutoff after new deal with SpaceX
+[LINK] https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/
+[PUBLISHED] Thu, 03 Dec 2026 02:10:36 +0000
+[SUMMARY]
+Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.
+---
+[TITLE] Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’
+[LINK] https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/
+[PUBLISHED] Wed, 02 Dec 2026 20:46:53 +0000
+[SUMMARY]
+The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.
+---
+[TITLE] Perplexity caught an autonomous AI hacker trying to steal tokens
+[LINK] https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/
+[PUBLISHED] Wed, 02 Dec 2026 19:29:16 +0000
+[SUMMARY]
+The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.
+---
+[수집 오류] https://venturebeat.com/category/ai/feed/ - 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/
+---

@@ -1,0 +1,54 @@
+[LINK] https://news.google.com/rss/articles/CBMibEFVX3lxTE1RRDBGXzV1N2dqNFdRUUZBMll1UlJHZ043ZFlLT05VaExkZnFQcjBNc1ZGSDlqTWVLdlhzOVFxM2NnSndEakQ5dkJteHhCUFZ2REc0aXZZZ3hmdGE4ZlhITThSS0kzaVJUZXNLVA?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTem5SUW4tY3Zpc3c0WV9HNGRYS1BfU2lqNVltX0ltQ01qWl81UVl3anE5R09UOGQ1YVBDSnpWbDJOMzZYLTlfUG9qblE0ZjdJbGxBS21YZkZmRkpsUXR1T3lxem9WbmNZ0gFsQVVfeXFMUHVGM0NQenFSczhLOE5JcmJGNFNWcVVvd0gtYkxMQkV1Qm1wd2Z3Z2N6eFhXMWJCUWRtSnFDZG4tR0VFQm85YTdCWVA5SUNWNUU4MmFmRW53SnNDSGFXbUFjNkNCZm9DT0NlY1Ut?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[TITLE] 대형 AI가 소형 모델에 기억하는 법 가르친다…MIT·카네기멜런대, 새로운 로봇 기억 기술 ‘워크스페이스 모델’ 개발 - 인공지능신문
+[LINK] https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05SnpGMFVnUGs3RFlxU1FjU3VQQV9RYnNuY2ZiRTkxUUtMNWNqSkQ2MXhkRjA1TDZzamF0eW5LcGdaQWNPSlBzanF3VmFDM25zR2NHUG5Wam5CZ0FIdHRDLXRNZUdMdlE?oc=5
+[PUBLISHED] Thu, 03 Dec 2026 02:05:12 GMT
+[BODY]
+Google News
+---
+[TITLE] 사람처럼 객체 관계를 이해하는 인공지능 개발...MIT AI연구소, '시각적 관계 작성 방법' 머신러닝 플랫폼 오픈소스로 공개 - 인공지능신문
+[LINK] https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkTnJZLUU2UWdQMDFycUZaWFNSWktzdllxLUhlN29LTmhWWnlYZ1ZXOFpQR1gyd1lPY3lIUmJKQ3lTOU9JeWF2Q3BEaDJzT295M2w3dmYtd3c3dFFQcVlaYUk0S1YxQW8?oc=5
+[PUBLISHED] Mon, 30 Nov 2026 08:00:00 GMT
+[BODY]
+Google News
+---
+[LINK] https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/
+[STATUS] SKIP (Score: 0)
+---
+[평가 오류] https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[LINK] https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/
+[STATUS] SKIP (Score: 0)
+---
+[평가 오류] https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[LINK] https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/
+[STATUS] SKIP (Score: 6)
+---
+[평가 오류] https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/
+[STATUS] SKIP (Score: Scrape Error)
+---
