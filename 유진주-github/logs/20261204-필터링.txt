@@ -52,3 +52,20 @@ Google News
 [LINK] https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/
 [STATUS] SKIP (Score: Scrape Error)
 ---
+[LINK] https://news.google.com/rss/articles/CBMiogFBVV95cUxQZmJYRVZjRHJkSUZTVXZsNXA1dzdacW1xVUlvR3BNc2o3TnMwZUFiLU43ODBVUkJ6RUttSUVzcUU4cDYtUlZEcERiQzQ1TjRJVE4tcl9RUTY3VThucFd0LVpBZkdOUFZLWkdIYXNKUHpmR0RNX21NWmg1OXVSeEFIOFpZemZhWGRsdVAxWG9oNmxTbS0xTFZHaWZkMm9wdmNZVnc?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://news.google.com/rss/articles/CBMidEFVX3lxTFBIcVRPYU5HR0tOVXlibmI5aE14Mm9OR2F6SmZNVW1VSUNsOXRDUFhhQm9rVk5SdlYzZTRWbERmVktjaTJjcEN6ZEZ5bk9sV25UeFZtQXFWcVVFOWpPNm4xcUpBZzYtb0xyeTZxUTY5R1VFNW1B?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[평가 오류] https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[LINK] https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/
+[STATUS] SKIP (Score: 6)
+---
