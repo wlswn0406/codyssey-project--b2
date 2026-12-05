@@ -1,0 +1,33 @@
+[LINK] https://news.google.com/rss/articles/CBMia0FVX3lxTE5teS11M2UwZFN3ZWw0X3lPLXBZdWpCQ3MzeXBLU0JqbEdYU29PcTMwNFRDc195dFY3VDF0WnV0WlVnemJCSXVndzRfTno5VnZzTGx1clhId3dqeWNYbUN2NU5mQTBlUEduSUhJ0gFrQVVfeXFMTm15LXUzZTBkU3dlbDRfeU8tcFl1akJDczN5cEtTQmpsR1hTb09xMzA0VENzX3l0VjdUMXRadXRaVWd6YkJJdWd3NF9OejlWdnNMbHVyWEh3d2p5Y1htQ3Y1TmZBMGVQR25JSEk?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://news.google.com/rss/articles/CBMigAFBVV95cUxPVDM4ODdVdEJKWUNKVG1jaHNqQUZGbE9Uc3pVMDB3QWpDTTlaTTJoVExXZ0I1ZWFURi1oVlNqVzRrblpsdFZmdktJNkdRazl6eEFSNktvTmxTeGx6M1VqdURzOWtOUGJYRnpYM05GSFJVUnJfRGFMZkJqMGFqUGJXQ9IBlAFBVV95cUxPWWZoM09IRGtScVlrUER5QmFlOGpaYlhjdjdua3ItekVreWxmNnk4MG9ndi1RZHFzOUw4RW53YlRMTXBfV3htTmc3N1J0MFJoQUM1bzdFeHlQZFJMTjZWZFA2Y0dwTHBTNGF6R3hrdXQ0QVVwaFZqdV9aWTdUa2lINGNjN0xDbUpvU2Q0c1pkR0MwSTVu?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://news.google.com/rss/articles/CBMia0FVX3lxTE1rcXlFd3pydDNuNXZMR3FfQWZVQVZ4LTdRZDRXWC1UWEhvWmdCLXpZUjJ2MWxLbVZ0VTJmQ1BKeklmcS1oN0xHZFJ4YXJGVGxjS3k0dTlwSVVTaUVIYXFMT29XVEVUNXVYSEZz0gFuQVVfeXFMTTgyV3Z6enpiZTN4UG5RQ1cyOXVXNUhUM2hFVGNGbERrS2JiSElDUkNNQ0JSZHAxaE9vNE0tNXRIMjFRMEdPOUh6WFNKOG5oMWhnTkxmb2E4SGUzc0hzX2dxbmtuWnhFUFkxVERqTEE?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFd2xvY2RJbDV0QW9QSDIydWI4b2gyZWIyVno1TWp4UkJWcEpXak1sSml6N2R6NHowdGFlUjRjcVNLYkIxREdlSU81WEZMV25QZ1FIelhJdzdQWnI3a191ZEh4NFcwQkk?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4bTBHNU9weV9tZDFrUGh3MHlzaFV6dzR6Y3RaY2pSYU9GSlF5ZlE1X1JPaTBjRHo5Qm1lQS1hZ1RKbDlhSzJyODRRdFpQUWcxYl9v0gFYQVVfeXFMUEFOd3hlZVA4dXVQdDctM1ZCOW94QzN4WnJ2dXBLQlM5U1pzbXdPSUFmMG1qLWV6TVdaRkNLSjViVDNLbmttSEc2aVp6d1J0QjE1TnlTa0Fweg?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[평가 오류] https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[평가 오류] https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[평가 오류] https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[LINK] https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/
+[STATUS] SKIP (Score: 0)
+---
