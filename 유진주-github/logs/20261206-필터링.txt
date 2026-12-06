@@ -1,0 +1,14 @@
+[LINK] https://news.google.com/rss/articles/CBMickFVX3lxTE16OTlKdzZ4X25ROHBhQWlFOEhoUWZjMkpIOF9WVFk0RnRqdGlwZTVoMnUtU2F2UWFLZGFlNGh4SlhGQnNmN18zMlV0anNnZzl4NDV6UW52MFZBQlVIU1FFWEt3RDNBcHJ1ZVlHX3B2emRCQQ?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[평가 오류] https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[LINK] https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/
+[STATUS] SKIP (Score: 0)
+---

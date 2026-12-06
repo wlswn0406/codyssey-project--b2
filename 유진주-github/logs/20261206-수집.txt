@@ -1,0 +1,28 @@
+[수집 파이프라인 실행] 2026-12-06 12:35:09
+---
+[TITLE] AI 곡 첫 음방 1위, 그럼 연말 시상식 트로피는 누가…인공지능? 기획자? - 한겨레
+[LINK] https://news.google.com/rss/articles/CBMickFVX3lxTE16OTlKdzZ4X25ROHBhQWlFOEhoUWZjMkpIOF9WVFk0RnRqdGlwZTVoMnUtU2F2UWFLZGFlNGh4SlhGQnNmN18zMlV0anNnZzl4NDV6UW52MFZBQlVIU1FFWEt3RDNBcHJ1ZVlHX3B2emRCQQ?oc=5
+[PUBLISHED] Sat, 05 Dec 2026 13:08:00 GMT
+[SUMMARY]
+AI 곡 첫 음방 1위, 그럼 연말 시상식 트로피는 누가…인공지능? 기획자?&nbsp;&nbsp;한겨레
+---
+[TITLE] OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
+[LINK] https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/
+[PUBLISHED] Sat, 05 Dec 2026 20:22:40 +0000
+[SUMMARY]
+OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.
+---
+[TITLE] YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts
+[LINK] https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/
+[PUBLISHED] Sat, 05 Dec 2026 18:51:03 +0000
+[SUMMARY]
+YouTube stopped short of removing or fully demonetizing AI-generated music.
+---
+[TITLE] Jensen Huang does not recall
+[LINK] https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/
+[PUBLISHED] Sat, 05 Dec 2026 16:45:11 +0000
+[SUMMARY]
+Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.
+---
+[수집 오류] https://venturebeat.com/category/ai/feed/ - 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/
+---
