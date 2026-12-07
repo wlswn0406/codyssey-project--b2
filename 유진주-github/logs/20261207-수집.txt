@@ -1,0 +1,28 @@
+[수집 파이프라인 실행] 2026-12-07 12:52:30
+---
+[TITLE] Asia-Pacific Trade Facilitation Report 2026: Harnessing Artificial Intelligence in Trade Facilitation - KDI 경제교육정보센터
+[LINK] https://news.google.com/rss/articles/CBMickFVX3lxTE5Qd2RSc0Z3MEdTQkhmLVBBSkRMVnVIN1pGZW5VeF9GLV9qNGE3d0xsREUtcmdSaDcxSGN3SjRtY054eXp2Ti1kekd3bExUZHpUTlJjR3RENWdIMmg2bkRnYU5NU3Fnc1QzbmJBSHUtZk9Hdw?oc=5
+[PUBLISHED] Sat, 05 Dec 2026 23:15:40 GMT
+[SUMMARY]
+Asia-Pacific Trade Facilitation Report 2026: Harnessing Artificial Intelligence in Trade Facilitation&nbsp;&nbsp;KDI 경제교육정보센터
+---
+[TITLE] North Korea Pushes for Artificial Intelligence Education Starting in Middle School - NK경제
+[LINK] https://news.google.com/rss/articles/CBMiakFVX3lxTE91LXRaWldIbXY2LWF3ejc3QncxX01GN0JiSFJHMDFoc2p6MW1PWXphOC10ei1qNXRMM3d4WndxLWN5V1d6ak5uUWNOdk80UnduNHJKZVM3N2lxYVNKZTIwbFQ4aFRjWXU0NXfSAW5BVV95cUxNODJXdnp6emJlM3hQblFDVzI5dVc1SFQzaEVUY0ZsRGtLYmJISUNSQ01DQlJkcDFoT280TS01dEgyMVEwR085SHpYU0o4bmgxaGdOTGZvYThIZTNzSHNfZ3Fua25aeEVQWTFURGpMQQ?oc=5
+[PUBLISHED] Fri, 04 Dec 2026 07:27:31 GMT
+[SUMMARY]
+North Korea Pushes for Artificial Intelligence Education Starting in Middle School&nbsp;&nbsp;NK경제
+---
+[TITLE] Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation
+[LINK] https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/
+[PUBLISHED] Sun, 06 Dec 2026 21:42:49 +0000
+[SUMMARY]
+Anything is recommending that its app-building customers migrate to rival Replit.
+---
+[TITLE] Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’
+[LINK] https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/
+[PUBLISHED] Sun, 06 Dec 2026 16:32:36 +0000
+[SUMMARY]
+Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”
+---
+[수집 오류] https://venturebeat.com/category/ai/feed/ - 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/
+---
