@@ -1,0 +1,52 @@
+[LINK] https://news.google.com/rss/articles/CBMisgFBVV95cUxQbkJaWEF0bzBsdnhqdVZXOFZCZDRWTVNWbDJzMlNJdFF6bGZZQ0pRRldpaEpQWFMxUTl3NHBaVDNDYThOUURPV2FKdUJFR1RLUEx0NlJ6N2pVSDF6QVZXZzdmYTlsQXFIWko1eVBPRG4tQl9pZktmbmVVMExvaHc3QnN2SHFDRGxOTnp0WDNQQnJCZ2d1ZkY4NU1LWGVXNlFFYTJBYjJvZDBuakJoSTMtWnl3?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HckFHMjg1aTcxZS13TWhSeGFjNTN4S0FCY3Mxd1diU0NYTXNxMUktamdrNjVpVEo2TWdBcllHbDZTODM2cTQzWTVJak1pQmJqUFMtODdzbEM4ZWdNNW5pcU5xRV9iV0U?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[TITLE] 양자내성암호 전환 시한, 2030년에서 2027년으로 앞당긴 AI 연구소들 - www.itworld.co.kr
+[LINK] https://news.google.com/rss/articles/CBMi4gJBVV95cUxQLUNtWTlQY1EtYU05bmVVLW40dThSQzhtdjZ4TVVXUUx6cldPWmNxMFV2SUFEQThiU0E2WlRBNXBmYVBpYk1CaFlEeEtKVXpXRnhhMTlSc2lMb1Z6ZElDUHJxZHRCX013SUVwRk5hc3NuVWxoX1h5RXAyY1pieUNmei1MWUFlUWhsOWlTYVVsYl9nNmY0SVVST3JZbERDUE8zeE5FVkdXbUZ5UWdfTlM0WnNUVXUwbWtmM24tc0xCWFlSNWJJZ2h4eWhOcVNHX0JTTkFEdzVneGo0NWdRVG42Sm1fNmM3clRTbFo3d2g1dzdBbkZXN1BIOEdVRG9nSzdyaHoxSDl2VXRVc0dla1F3TWYyX0hFQnByaTB2Zi1rWnJkOEpUSDFEbEdpc2dwUEZwRWZ6U0Y5bFVuY3M2Vmt0SXVad1lzM0dMTVRTYjAwSXFUMVVlUWtZUXJKYk4wbXM4aXc?oc=5
+[PUBLISHED] Tue, 08 Dec 2026 04:39:41 GMT
+[BODY]
+Google News
+---
+[TITLE] FBI Warns AI 'Super Intelligence' Automates Cyberattacks - Science Monitor - 사이언스모니터
+[LINK] https://news.google.com/rss/articles/CBMif0FVX3lxTE50MWY2XzJ3czhlVjc1VmlybzNISV8ybFpLWjA0QzZ2S29RdVh3VExCdkZrYlhzS2hTS1RuWHNpTWotTm1aZlRrLVBqbjhGNkZ1ZkRaajR4V1dnSC1scklza0FRVUZ4Q3BmVHZtVWNKMTFTeXhvdENVZUFOYmxWZ2M?oc=5
+[PUBLISHED] Mon, 07 Dec 2026 16:14:36 GMT
+[BODY]
+Google News
+---
+[LINK] https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fX0UzZndyLU9KUjNpSk9Kb1BueEhUb094TktnQlBtdjJ1RXQ4MEo4R19oUXpWVjRBVTBrVjVnVmZzVE1JNVEteHNIRmp5Sjh5SGlGaVd1VWRFT3YwZVM3aHVvSDd4MFnSAWtBVV95cUxObXktdTNlMGRTd2VsNF95Ty1wWXVqQkNzM3lwS1NCamxHWFNvT3EzMDRUQ3NfeXRWN1QxdFp1dFpVZ3piQkl1Z3c0X056OVZ2c0xsdXJYSHd3anljWG1DdjVOZkEwZVBHbklISQ?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[TITLE] EU, 오픈AI와 앤트로픽 ‘AI 격리 이탈’ 사고 공식 조사 준비 - AI 매터스
+[LINK] https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tcTctUHg2M1lnclE0VE1tR0NhWUdfUi1xQUgxQkxDTkMza1hCQjczMU03NmFGZ3hZSVBkTkhzNDIyMl93WldzLWg0OVEyVThiYnJPQw?oc=5
+[PUBLISHED] Mon, 07 Dec 2026 07:39:05 GMT
+[BODY]
+Google News
+---
+[LINK] https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/
+[STATUS] SKIP (Score: 6)
+---
+[평가 오류] https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[LINK] https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/
+[STATUS] SKIP (Score: 6)
+---
+[평가 오류] https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[LINK] https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/
+[STATUS] SKIP (Score: 0)
+---
