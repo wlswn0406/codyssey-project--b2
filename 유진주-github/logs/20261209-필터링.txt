@@ -1,0 +1,53 @@
+[LINK] https://news.google.com/rss/articles/CBMia0FVX3lxTE5CRU1vc2NKcmhVZnF0bUZHQUF0bEhEQnFhbGJ1ZXEtWTVVYXpBcEc4bG4yNWd6M20yMkZpRmJYRlhSV25lRWljTTZlRS1oRngzX2dHTGRPSTJiel9UdzR0NWMwSm5TRmZtY3ZR0gFuQVVfeXFMT1pQOGZsMXNBT0pzN1hlaTY1YW1oY0g5b0VKcTVBM3BINHM3TkFuWWs4OGZMZ0RxcUtUbHVQWDlFVVhvRU1WUEZlNTlFZG8tRmFVSUNpLUkzMzR3RlVTQWUtem9TZjBUYWUzc3pGeUE?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://news.google.com/rss/articles/CBMibEFVX3lxTE03dFlHd3NXWmZqbWNhNFR1dWd6TnN4NTFlZlBUQkZwRlo2UUlHUEhMNDREQmFTLTdsYkR6cU5TNXJfX0d3WmhKWG14LTkxbXhGbUFrYVpmZTc4QW1YMzZkQXROVHlyTm5VekpwMA?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pWHBpRUFkOVpHZm5ZU3RtMnNxQlNMZjJTNEF4Sk9nX0ZzU05NWDZ6VkpUeEtQTTBYYXRUTVZLSlZHNGJmWjJqTm1HNnZ2SUNaU3g0SE1UX1VmSENWXy1ENnNYYXhwdWs?oc=5
+[STATUS] SKIP (Score: 6)
+---
+[LINK] https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aaXNtTEU2ZVhjd1hYSFROTGtzSW9aMVdfbEVPaXZuRjV6RmJ2Unh0NkQwOWc3Sk51ckViN3pDZ2w1TlR6YkhpcWl4bUc4TjFDekxqZl9RMHJyanZlTlRvWUJR?oc=5
+[STATUS] SKIP (Score: 6)
+---
+[평가 오류] https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[LINK] https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/
+[STATUS] SKIP (Score: 6)
+---
+[평가 오류] https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[LINK] https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/
+[STATUS] SKIP (Score: 0)
+---
+[평가 오류] https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[LINK] https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/
+[STATUS] SKIP (Score: 0)
+---
+[평가 오류] https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/ - API 호출 실패: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 44.423190253s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '44s'}]}}
+---
