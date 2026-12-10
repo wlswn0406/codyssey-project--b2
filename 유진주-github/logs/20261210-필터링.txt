@@ -1,0 +1,51 @@
+[LINK] https://news.google.com/rss/articles/CBMiakFVX3lxTFBFbWloWnRuQmFRRXk5TDBjQVBOdWtoeDNySFd4VzRPWG9fWjVQemd1bVJWcmhqNjZPMUZLUk0ySWxEbC1fYTNPRnQzcnlKODZ0X0x0djRjMzYzS29TdGJ2RGFrSW54YUpjc0HSAW5BVV95cUxPWlA4Zmwxc0FPSnM3WGVpNjVhbWhjSDlvRUpxNUEzcEg0czdOQW5Zazg4ZkxnRHFxS1RsdVBYOUVVWG9FTVZQRmU1OUVkby1GYVVJQ2ktSTMzNHdGVVNBZS16b1NmMFRhZTNzekZ5QQ?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kbkZpQTFkVF9Rb2FSMmYtY0xsX0dMS0daY051WFZsWjhmWldVcklwM3l3UW1TSVNnMXNWcElnTWpjdjNYRXlpTDVmTFQxX0lGb0ZITXNB?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/
+[STATUS] SKIP (Score: 0)
+---
+[평가 오류] https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[LINK] https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/
+[STATUS] SKIP (Score: 0)
+---
+[평가 오류] https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[LINK] https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/
+[STATUS] SKIP (Score: 0)
+---
+[평가 오류] https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[LINK] https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/
+[STATUS] SKIP (Score: 6)
+---
+[LINK] https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/
+[STATUS] SKIP (Score: 6)
+---
+[LINK] https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/
+[STATUS] SKIP (Score: 6)
+---
+[LINK] https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/
+[STATUS] SKIP (Score: 6)
+---
+[LINK] https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/
+[STATUS] SKIP (Score: 6)
+---
