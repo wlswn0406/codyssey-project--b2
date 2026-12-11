@@ -1,0 +1,35 @@
+[LINK] https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pTUNOSzhkeE9LLVJKUmRudEdmRGthbE1QalhFZTVGLWgxcDNyVEVVUXVIS0ctZVJPcmRyT2RFZGFjOEVETHdrZHN6UkRWRFpVZnBINkhZMU81OVNjUVNDTXlZNkxFNTQ?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5U2tYVHZZUEU4c2taY1Y5czUtQ3dkUlBKUnNLQTZvMFl1WkJPcHYxbVVVUnd2eV8wc3lyODBFR1N6SF9tOEZnZlNhVklnME1NNDZKVkRSdG1HMWVMa1MybTJOS2Y2QQ?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/
+[STATUS] SKIP (Score: 6)
+---
+[LINK] https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/
+[STATUS] SKIP (Score: 0)
+---
+[평가 오류] https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[LINK] https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/
+[STATUS] SKIP (Score: 6)
+---
