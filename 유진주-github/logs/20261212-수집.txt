@@ -1,0 +1,28 @@
+[수집 파이프라인 실행] 2026-12-12 21:00:29
+---
+[TITLE] Zoox co-founder’s newest project is a shape-shifting delivery robot
+[LINK] https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/
+[PUBLISHED] Sat, 12 Dec 2026 00:11:21 +0000
+[SUMMARY]
+Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.
+---
+[TITLE] SpaceX is building a 64-foot wall around its data center. Will it stop complaints?
+[LINK] https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/
+[PUBLISHED] Fri, 11 Dec 2026 20:57:05 +0000
+[SUMMARY]
+SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?
+---
+[TITLE] SpaceX-inspired heat pump startup raises $320M to cool data centers
+[LINK] https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/
+[PUBLISHED] Fri, 11 Dec 2026 16:10:27 +0000
+[SUMMARY]
+Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.
+---
+[TITLE] Sex, drugs, and security clearances: The trouble with nationalizing AI
+[LINK] https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/
+[PUBLISHED] Fri, 11 Dec 2026 16:05:06 +0000
+[SUMMARY]
+U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.
+---
+[수집 오류] https://venturebeat.com/category/ai/feed/ - 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/
+---
