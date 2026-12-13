@@ -1,0 +1,16 @@
+[TITLE] 英 "소수 빅테크 AI쏠림, 시스템 리스크 초래" 경고 - 지디넷코리아
+[LINK] https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MdldIS25scXY3SUUzMUMzRDNBclREOGc0anlFT1hRZkJZd3JSSzJGSDNha0taRktadFRVeWF5X2hyREtVM3FFbnNGc0k5cktpb1E4Ti1n?oc=5
+[PUBLISHED] Sun, 13 Dec 2026 03:23:06 GMT
+[BODY]
+Google News
+---
+[평가 오류] https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[평가 오류] https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
+[STATUS] SKIP (Score: Scrape Error)
+---

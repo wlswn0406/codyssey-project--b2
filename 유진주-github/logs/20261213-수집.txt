@@ -1,0 +1,22 @@
+[수집 파이프라인 실행] 2026-12-13 18:49:56
+---
+[TITLE] 英 "소수 빅테크 AI쏠림, 시스템 리스크 초래" 경고 - 지디넷코리아
+[LINK] https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MdldIS25scXY3SUUzMUMzRDNBclREOGc0anlFT1hRZkJZd3JSSzJGSDNha0taRktadFRVeWF5X2hyREtVM3FFbnNGc0k5cktpb1E4Ti1n?oc=5
+[PUBLISHED] Sun, 13 Dec 2026 03:23:06 GMT
+[SUMMARY]
+英 "소수 빅테크 AI쏠림, 시스템 리스크 초래" 경고&nbsp;&nbsp;지디넷코리아
+---
+[TITLE] Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers
+[LINK] https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
+[PUBLISHED] Sat, 12 Dec 2026 18:00:00 +0000
+[SUMMARY]
+Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.
+---
+[TITLE] OpenAI reportedly sees major revenue slowdown
+[LINK] https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
+[PUBLISHED] Sat, 12 Dec 2026 17:27:55 +0000
+[SUMMARY]
+OpenAI reportedly missed most of its revenue targets in November.
+---
+[수집 오류] https://venturebeat.com/category/ai/feed/ - 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/
+---
