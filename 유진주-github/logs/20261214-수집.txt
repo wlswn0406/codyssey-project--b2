@@ -1,0 +1,22 @@
+[수집 파이프라인 실행] 2026-12-14 19:19:09
+---
+[TITLE] Claude users’ biggest request is AI safety
+[LINK] https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/
+[PUBLISHED] Sun, 13 Dec 2026 19:33:17 +0000
+[SUMMARY]
+Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.
+---
+[TITLE] There’s more to the AI viking slop that’s circulating the internet
+[LINK] https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/
+[PUBLISHED] Sun, 13 Dec 2026 16:00:00 +0000
+[SUMMARY]
+These videos echo Viking-inspired imagery that lingers around far-right political movements.
+---
+[TITLE] Researchers found that video games like Tetris can hinder AI cyberattacks
+[LINK] https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/
+[PUBLISHED] Sun, 13 Dec 2026 15:00:00 +0000
+[SUMMARY]
+Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.
+---
+[수집 오류] https://venturebeat.com/category/ai/feed/ - 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/
+---
