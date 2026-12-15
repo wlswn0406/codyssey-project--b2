@@ -1,0 +1,45 @@
+[LINK] https://news.google.com/rss/articles/CBMiugJBVV95cUxPeDB1bTcteHdsTUs4eHRKZkZXWUZKeFUtYXZmMDE5dnJtVlk5X0p6dGM5Z3ZRQ1BRWFltTW5BLTBUSjVmM3NMekFqUnZuQWZwWDhHdy0tWWN1Y1NNUlFUVEF4NllSYkN0ZzZxVjVxbHQ3NG44YWFkd0F2QWJfcXpoV0oxVWk2c0liNEZuQjMtN0xPd2k2bEVPNGx2WmJ2QUxVUGFGT2x6eHMxeXlPcnk0a3JOT2ZUdUlCclpSNFp1SUVzTnZTazJ5NFgybmozQnJkbkY2UmtfYm90dGNJZThzcHF5ZG9Ka3dET3BhS2dzQTVQcFBqTDVqMkxSUUpGUS16TVN2OVM5WXgzLXN4bWoxZzlWSjVOeElvNUdfRHl5czU4VUViOGkzeGswVVZTcUprMjV1a25JQWxvdw?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[평가 오류] https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[LINK] https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/
+[STATUS] SKIP (Score: 0)
+---
+[평가 오류] https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[LINK] https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/
+[STATUS] SKIP (Score: 6)
+---
+[평가 오류] https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[평가 오류] https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[LINK] https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/
+[STATUS] SKIP (Score: 0)
+---
+[평가 오류] https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[평가 오류] https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[LINK] https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/
+[STATUS] SKIP (Score: 0)
+---

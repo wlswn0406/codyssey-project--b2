@@ -1,0 +1,70 @@
+[수집 파이프라인 실행] 2026-12-16 01:18:02
+---
+[TITLE] ‘수학계의 모차르트’ 테렌스 타오 “인간 지능이 우주의 중심 아니다…이제 AI들의 행성이 있다” - Benzinga
+[LINK] https://news.google.com/rss/articles/CBMiugJBVV95cUxPeDB1bTcteHdsTUs4eHRKZkZXWUZKeFUtYXZmMDE5dnJtVlk5X0p6dGM5Z3ZRQ1BRWFltTW5BLTBUSjVmM3NMekFqUnZuQWZwWDhHdy0tWWN1Y1NNUlFUVEF4NllSYkN0ZzZxVjVxbHQ3NG44YWFkd0F2QWJfcXpoV0oxVWk2c0liNEZuQjMtN0xPd2k2bEVPNGx2WmJ2QUxVUGFGT2x6eHMxeXlPcnk0a3JOT2ZUdUlCclpSNFp1SUVzTnZTazJ5NFgybmozQnJkbkY2UmtfYm90dGNJZThzcHF5ZG9Ka3dET3BhS2dzQTVQcFBqTDVqMkxSUUpGUS16TVN2OVM5WXgzLXN4bWoxZzlWSjVOeElvNUdfRHl5czU4VUViOGkzeGswVVZTcUprMjV1a25JQWxvdw?oc=5
+[PUBLISHED] Mon, 14 Dec 2026 11:56:47 GMT
+[SUMMARY]
+‘수학계의 모차르트’ 테렌스 타오 “인간 지능이 우주의 중심 아니다…이제 AI들의 행성이 있다”&nbsp;&nbsp;Benzinga
+---
+[TITLE] Nvidia reportedly pauses AI chip shipments to China
+[LINK] https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/
+[PUBLISHED] Tue, 15 Dec 2026 15:11:14 +0000
+[SUMMARY]
+Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.
+---
+[TITLE] Freebuff raises $15M as it bets ads can pay for free AI tools
+[LINK] https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/
+[PUBLISHED] Tue, 15 Dec 2026 14:00:00 +0000
+[SUMMARY]
+The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.
+---
+[TITLE] UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct
+[LINK] https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/
+[PUBLISHED] Tue, 15 Dec 2026 12:41:58 +0000
+[SUMMARY]
+CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues
+---
+[TITLE] Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out
+[LINK] https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/
+[PUBLISHED] Tue, 15 Dec 2026 00:46:47 +0000
+[SUMMARY]
+Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.
+---
+[TITLE] Perplexity raises at $35B valuation with participation from Nvidia
+[LINK] https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/
+[PUBLISHED] Mon, 14 Dec 2026 20:41:52 +0000
+[SUMMARY]
+Perplexity's pivot to enterprise AI is working.
+---
+[TITLE] OpenAI’s Skydive offers high-speed voice-controlled computer use
+[LINK] https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/
+[PUBLISHED] Mon, 14 Dec 2026 19:38:11 +0000
+[SUMMARY]
+Skydive allows you to control your computer by speaking to OpenAI's models directly.
+---
+[TITLE] Apple says Siri Recap and Live Rewind won’t ship with its latest software update
+[LINK] https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/
+[PUBLISHED] Mon, 14 Dec 2026 19:32:28 +0000
+[SUMMARY]
+Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.
+---
+[TITLE] Kara raises $8.2M to cool AI chips with lab-grown diamonds
+[LINK] https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/
+[PUBLISHED] Mon, 14 Dec 2026 17:00:00 +0000
+[SUMMARY]
+Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.
+---
+[TITLE] Google’s new Gemini agent takes on Muse and Instinct
+[LINK] https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/
+[PUBLISHED] Mon, 14 Dec 2026 17:00:00 +0000
+[SUMMARY]
+Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.
+---
+[TITLE] There’s more to the AI Viking slop that’s circulating on the internet
+[LINK] https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/
+[PUBLISHED] Sun, 13 Dec 2026 16:00:00 +0000
+[SUMMARY]
+These videos echo Viking-inspired imagery that lingers around far-right political movements.
+---
+[수집 오류] https://venturebeat.com/category/ai/feed/ - 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/
+---
