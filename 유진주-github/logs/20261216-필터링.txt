@@ -43,3 +43,38 @@
 [LINK] https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/
 [STATUS] SKIP (Score: 0)
 ---
+[LINK] https://news.google.com/rss/articles/CBMibEFVX3lxTE80d2UzdkowYnFCLWNQVUxGaXRhOFh2RlpkZkM3LWNrMU41TGlON0pRalYyU0toRDRRRnZ1X2E3RTk0WnFLV3ZaWnpXZW85YV94S3lDOF9EUWdBM1B4azN3NWRYUURJNmo4WU5zcA?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HTXlYVi03c0szcXNMLXlDX0VDQllvN3pwbFIyTVY2WGl6Uy1vWk5MeUN6V3FZMS1Vc1AxbmZmZFd1OHpSUDkxWUtvaW1jNTBqMU1SeVY5dUFpSVN6aEFKcU5mN2lWQkk?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/
+[STATUS] SKIP (Score: 0)
+---
+[평가 오류] https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[평가 오류] https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[평가 오류] https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[평가 오류] https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[LINK] https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/
+[STATUS] SKIP (Score: 0)
+---

@@ -68,3 +68,61 @@ These videos echo Viking-inspired imagery that lingers around far-right politica
 ---
 [수집 오류] https://venturebeat.com/category/ai/feed/ - 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/
 ---
+[수집 파이프라인 실행] 2026-12-16 18:59:37
+---
+[TITLE] 수산아이앤티 ‘eSafe AI’, 인공지능 제품·서비스 확인서 획득…공공 AI 보안 시장 공략 - 데일리시큐
+[LINK] https://news.google.com/rss/articles/CBMibEFVX3lxTE80d2UzdkowYnFCLWNQVUxGaXRhOFh2RlpkZkM3LWNrMU41TGlON0pRalYyU0toRDRRRnZ1X2E3RTk0WnFLV3ZaWnpXZW85YV94S3lDOF9EUWdBM1B4azN3NWRYUURJNmo4WU5zcA?oc=5
+[PUBLISHED] Wed, 16 Dec 2026 03:29:28 GMT
+[SUMMARY]
+수산아이앤티 ‘eSafe AI’, 인공지능 제품·서비스 확인서 획득…공공 AI 보안 시장 공략&nbsp;&nbsp;데일리시큐
+---
+[TITLE] "인공지능은 우리 아이들에게 안전한가?"…유엔 독립 AI 과학패널, 아동 권리 위협하는 10대 위험 공개 - 인공지능신문
+[LINK] https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HTXlYVi03c0szcXNMLXlDX0VDQllvN3pwbFIyTVY2WGl6Uy1vWk5MeUN6V3FZMS1Vc1AxbmZmZFd1OHpSUDkxWUtvaW1jNTBqMU1SeVY5dUFpSVN6aEFKcU5mN2lWQkk?oc=5
+[PUBLISHED] Tue, 15 Dec 2026 03:20:40 GMT
+[SUMMARY]
+"인공지능은 우리 아이들에게 안전한가?"…유엔 독립 AI 과학패널, 아동 권리 위협하는 10대 위험 공개&nbsp;&nbsp;인공지능신문
+---
+[TITLE] Meta brings Muse to India after forcing Instinct off WhatsApp
+[LINK] https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/
+[PUBLISHED] Wed, 16 Dec 2026 03:42:00 +0000
+[SUMMARY]
+Muse app will be available only on iOS in India at launch
+---
+[TITLE] Allstate finally admits massive tech outage was caused by AI-driven cyberattacks
+[LINK] https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/
+[PUBLISHED] Tue, 15 Dec 2026 23:48:41 +0000
+[SUMMARY]
+The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.
+---
+[TITLE] Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation
+[LINK] https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/
+[PUBLISHED] Tue, 15 Dec 2026 23:35:00 +0000
+[SUMMARY]
+Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.
+---
+[TITLE] Nvidia is latest to challenge Jev with its first open weight decision model
+[LINK] https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/
+[PUBLISHED] Tue, 15 Dec 2026 21:34:10 +0000
+[SUMMARY]
+While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.
+---
+[TITLE] A new kind of cyberattack is targeting coding agents
+[LINK] https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/
+[PUBLISHED] Tue, 15 Dec 2026 20:49:47 +0000
+[SUMMARY]
+The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.
+---
+[TITLE] Will a cuter robot get physical AI into homes faster?
+[LINK] https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/
+[PUBLISHED] Tue, 15 Dec 2026 20:28:45 +0000
+[SUMMARY]
+Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.
+---
+[TITLE] AI agents are running into a busywork problem
+[LINK] https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/
+[PUBLISHED] Tue, 15 Dec 2026 19:48:51 +0000
+[SUMMARY]
+AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.
+---
+[수집 오류] https://venturebeat.com/category/ai/feed/ - 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/
+---
