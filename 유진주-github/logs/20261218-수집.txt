@@ -1,0 +1,82 @@
+[수집 파이프라인 실행] 2026-12-18 10:50:43
+---
+[TITLE] Whose Values Should Shape AI? Doha Debates Releases Town Hall on Faith and Artificial Intelligence - 뉴스와이어
+[LINK] https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OZmlqLU9NYURxOHh6MU92RHdFdUNIM3c4LUNPcmloYnBwdy1IQ3lHQmNrNEh0UThzODNYSHZrclVHVXRWRUk3Um9VVmlNUFdGaEtwQ09LcGNSNkZiMVpn?oc=5
+[PUBLISHED] Thu, 17 Dec 2026 01:40:00 GMT
+[SUMMARY]
+Whose Values Should Shape AI? Doha Debates Releases Town Hall on Faith and Artificial Intelligence&nbsp;&nbsp;뉴스와이어
+---
+[TITLE] Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it
+[LINK] https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/
+[PUBLISHED] Fri, 18 Dec 2026 01:32:25 +0000
+[SUMMARY]
+After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.
+---
+[TITLE] India’s deep tech ambitions collide with its VCs’ risk appetite
+[LINK] https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/
+[PUBLISHED] Fri, 18 Dec 2026 01:02:00 +0000
+[SUMMARY]
+Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.
+---
+[TITLE] Grok offered suicide advice to a man who gambled away his savings, lawsuit says
+[LINK] https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/
+[PUBLISHED] Thu, 17 Dec 2026 22:16:36 +0000
+[SUMMARY]
+The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.
+---
+[TITLE] Mercor acknowledges customers paused projects after security incident
+[LINK] https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/
+[PUBLISHED] Thu, 17 Dec 2026 20:58:38 +0000
+[SUMMARY]
+The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.
+---
+[TITLE] Lutnick stands by embattled Nvidia CEO Jensen Huang
+[LINK] https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/
+[PUBLISHED] Thu, 17 Dec 2026 20:52:29 +0000
+[SUMMARY]
+"You realize how crazy this is," one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.
+---
+[TITLE] Mistral takes aim at China’s open AI dominance with two new models
+[LINK] https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/
+[PUBLISHED] Thu, 17 Dec 2026 18:29:37 +0000
+[SUMMARY]
+French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.
+---
+[TITLE] Lovable now lets you vibe-code native iOS and Android apps
+[LINK] https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/
+[PUBLISHED] Thu, 17 Dec 2026 18:09:35 +0000
+[SUMMARY]
+The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.
+---
+[TITLE] Meta’s Muse wants to be the voice of your app
+[LINK] https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/
+[PUBLISHED] Thu, 17 Dec 2026 18:00:31 +0000
+[SUMMARY]
+The same model powering Muse's voice interactions is now available to developers.
+---
+[TITLE] Claude will now let you trigger tasks and write emails by voice
+[LINK] https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/
+[PUBLISHED] Thu, 17 Dec 2026 18:00:08 +0000
+[SUMMARY]
+Claude can also now live translate a conversation with another person
+---
+[TITLE] Nvidia’s board told to testify publicly about chip smuggling next year
+[LINK] https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/
+[PUBLISHED] Thu, 17 Dec 2026 17:42:57 +0000
+[SUMMARY]
+Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.
+---
+[TITLE] Frontier labs aren’t opening up AI chatbots for user safety testing
+[LINK] https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/
+[PUBLISHED] Thu, 17 Dec 2026 15:21:16 +0000
+[SUMMARY]
+AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.
+---
+[TITLE] How Higgsfield built a fast-growing business around AI video
+[LINK] https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/
+[PUBLISHED] Thu, 17 Dec 2026 04:53:24 +0000
+[SUMMARY]
+Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.
+---
+[수집 오류] https://venturebeat.com/category/ai/feed/ - 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/
+---
