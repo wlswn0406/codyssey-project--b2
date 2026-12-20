@@ -1,0 +1,25 @@
+[LINK] https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VaVpIUW5TTV9QdHpwMW9odUxWNVV3em5NTHUwTU45VURpQkpSaUROZ0lCNk9iS05SQllqYWxoVEo4WHp1X2JfSktFS2tTQ0EyV1lEN2FPU01NYmtUQXhB?oc=5
+[STATUS] SKIP (Score: 6)
+---
+[LINK] https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/
+[STATUS] SKIP (Score: 6)
+---
+[LINK] https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/
+[STATUS] SKIP (Score: 6)
+---
+[LINK] https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/
+[STATUS] SKIP (Score: 0)
+---
+[평가 오류] https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[평가 오류] https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/
+[STATUS] SKIP (Score: Scrape Error)
+---
