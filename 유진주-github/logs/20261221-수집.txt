@@ -1,0 +1,34 @@
+[수집 파이프라인 실행] 2026-12-21 10:39:50
+---
+[TITLE] 인공지능 윤리, 선언에서 실천으로…유네스코·LG AI연구원, 글로벌 책임 있는 AI 역량 강화 - 인공지능신문
+[LINK] https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jcU54cFNlLXZ6OGxXUUNtYWQ1ejhUQmh0N2tUSG51X0txMjJUTVRGQ2tlNXByaXI2LXpqOThFeDhGNHdJdjZ4RDhwMEhWTjU0RG5JRElqUklKT2ZJMVBqdzQ3d1hsMDA?oc=5
+[PUBLISHED] Sun, 20 Dec 2026 07:20:34 GMT
+[SUMMARY]
+인공지능 윤리, 선언에서 실천으로…유네스코·LG AI연구원, 글로벌 책임 있는 AI 역량 강화&nbsp;&nbsp;인공지능신문
+---
+[TITLE] In India, astrology apps have overtaken dating apps, with a boost from AI
+[LINK] https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/
+[PUBLISHED] Mon, 21 Dec 2026 01:00:00 +0000
+[SUMMARY]
+Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.
+---
+[TITLE] ‘Dune’ director says ‘there’s no AI in the film’
+[LINK] https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/
+[PUBLISHED] Sun, 20 Dec 2026 21:48:42 +0000
+[SUMMARY]
+"If it replaces human creativity, then there's a problem."
+---
+[TITLE] Timothée Chalamet closes SNL with a plea for AI guardrails
+[LINK] https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/
+[PUBLISHED] Sun, 20 Dec 2026 17:26:34 +0000
+[SUMMARY]
+Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.
+---
+[TITLE] a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld
+[LINK] https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/
+[PUBLISHED] Sun, 20 Dec 2026 16:10:00 +0000
+[SUMMARY]
+Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a "Weird Science" home.
+---
+[수집 오류] https://venturebeat.com/category/ai/feed/ - 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/
+---
