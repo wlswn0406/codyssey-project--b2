@@ -1,0 +1,34 @@
+[LINK] https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iaEttWnBTemRrSkduUlJicHNvUTBnTFhic1diWVU3LW1pV0lLdVBObm5EbnE5SFhrUC1JSzV1M1dHM0EyTWZQdzduRW9pZkJGbWREV0RkcE9wUV90STUtbVZmNUoxc00?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[TITLE] [인공지능 줌인] 오픈AI·앤트로픽, 안전 내세우며 미공개 최첨단 AI 모델을 파트너사들에 유료로?… 기업들 “강압적이다” - 위키리크스한국
+[LINK] https://news.google.com/rss/articles/CBMicEFVX3lxTE5Wdmk2YWZoRDNhdmhTSXlpbzBmR2Q5cVZONGtncFQzdm8zeE1aOG9QOFdOQzNSZFAwNWI5emdoWlBoOW4xZUxmMzVad0xxMTNnc05sM0RNaU1kUzRhQ2xiMUhSaXRjT0lrT0VDTXNnUmI?oc=5
+[PUBLISHED] Tue, 22 Dec 2026 21:02:54 GMT
+[BODY]
+Google News
+---
+[LINK] https://news.google.com/rss/articles/CBMiV0FVX3lxTE9pcjBzQnhlTGtRMzBUdTl2M1ZqRHZlRE9ONlRmT3ZqYmtubW5EcHpQOTAtMnpHbElRMm5kaHlBa1dCRDNSRmYxSklLa1FUOTRXQWw1Z1FiTdIBXEFVX3lxTFBZcmE4YXl4YVJMQUJtUW44Q2ZSeE1xMVUzcU5BSEJlYXc3SlRkQk1vejJveWROUXd2M1ZDYU1vN0ZERjBiMjBHZkFKQXppbG1PUUw1elAtaF9RRVd3?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/
+[STATUS] SKIP (Score: 0)
+---
+[평가 오류] https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[평가 오류] https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[LINK] https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/
+[STATUS] SKIP (Score: 0)
+---
