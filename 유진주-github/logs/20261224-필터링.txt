@@ -1,0 +1,21 @@
+[LINK] https://news.google.com/rss/articles/CBMiS0FVX3lxTE1wSFU1MTUyMjdUbGpmS1FJdm5wR1hWQk1FQm9xZVV1dVlfWFFQQmRuMkpxZDRlbkM4aFh4WHA2dFg1X0pTZU90a0pQNA?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nbzJ2OUxzS3d5UGJiWTB4b2lTaklHUUxCdTVpT0FiV2lHWVRZdGxPWlloWXcwdElhQkdKYm5FZVJ2dVJqcThoeU9qSVl5S2JDZUVLbUQ2THVQNU95TEJWclBsX1FHVWs?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[평가 오류] https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[평가 오류] https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[평가 오류] https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/
+[STATUS] SKIP (Score: Scrape Error)
+---
