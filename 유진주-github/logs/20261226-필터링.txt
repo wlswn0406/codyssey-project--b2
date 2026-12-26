@@ -1,0 +1,5 @@
+[평가 오류] https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/
+[STATUS] SKIP (Score: Scrape Error)
+---
