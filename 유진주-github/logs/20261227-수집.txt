@@ -1,0 +1,18 @@
+[수집 파이프라인 실행] 2026-12-27 11:04:20
+---
+[수집 오류] https://news.google.com/rss/search?q=AI+OR+Artificial+Intelligence&hl=ko&gl=KR&ceid=KR:ko - 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=AI+OR+Artificial+Intelligence&hl=ko&gl=KR&ceid=KR:ko
+---
+[TITLE] North Korean crypto hacks are reportedly powered by AI and social engineering
+[LINK] https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/
+[PUBLISHED] Sat, 26 Dec 2026 21:30:32 +0000
+[SUMMARY]
+vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.
+---
+[TITLE] Study finds AI chatbots abandon safe medical advice when users push back
+[LINK] https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/
+[PUBLISHED] Sat, 26 Dec 2026 18:25:12 +0000
+[SUMMARY]
+While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.
+---
+[수집 오류] https://venturebeat.com/category/ai/feed/ - 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/
+---
