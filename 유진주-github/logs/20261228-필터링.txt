@@ -1,0 +1,24 @@
+[LINK] https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMSG00dWdQS1BadXVGbWpYNDFNN2tOLWthRFlLdEN1aHlwcXVVWmtxUHlZZDdpRE4wa1pBOGlmVkIyZjQzZDhCZnpYdDI2YUZQcFJSTl80Nk5Ta3g2M3JnZA?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://news.google.com/rss/articles/CBMi0wJBVV95cUxQVU5ZdlRzN2ZReE1zMUFVeWtoSF9wMlJIa041VkY0RmVIemhOOEFJM3NoTWt6Y1pKQllscjlFV3EtZ2kyOE5GN0E4dHdUSVdqdTNqZ3ZFOVJ6TGpBSWYtejNTS2dtRmlJSkhLcHF5dUk4VXAtNW53STJvaFBrY1paS0hTc1VmRGVZdkVNbnRGdHlWMGpac19jOWNpT1JxWndXUEJ1VVJmWk9yRmM5cmJzX1E3bmdZTUZ2eVJqcXM2RjhsTUE5UjNUOXJ4Ty1PblJtWTN0dnBmc0lETUp2bjd2VXEyaW1BNnJsVWlXM1QyZlhGS0dqcUFwd09kdWhEWXhNRXFWQmdhZUZwbWVRT1o2QzU4ZEpfVnItUzR1SmY5M3paM0VtenhfeFRrNHhzS2I4LWVNc0ZwQ3pRZEM2TUtjbVMwNzhGcGw5NloyaTFMQnJlU28?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://news.google.com/rss/articles/CBMibEFVX3lxTE8tOC1xbDFld09wMEREMVpNLXFtazVPVi0teWpPMFJOY3lmMXFQOFVEd3dhWEZ4UkRLZURZZmhLT0pyemNibkhZelpSYURyeWcwVE9GZ2s4bmRuOGpudmx2NWUtZXFVOFltMkJrUw?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[평가 오류] https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[평가 오류] https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[평가 오류] https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/
+[STATUS] SKIP (Score: Scrape Error)
+---
