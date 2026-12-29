@@ -1,0 +1,17 @@
+[LINK] https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HUmZEWlYxVzNaeW00Nk5BM1V4UzBCWjI0eFF3Y1Zic2FuZGZZRVdUMDBtemlLQ1FJNFFieDBRem9oZFBKc1VXaVRSci01RVhacnIxMEJSal9DM1pub0xodjROd2tLcWc?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://news.google.com/rss/articles/CBMi0wJBVV95cUxNTkRVbGk4MEdnaHdpa2cxQ1NHZk5nUDc4TUpWWjh4S0c0S1RnUnF6aUNXdEFhZjdFX0V2b1ZDcGpzc1JiVkdyUl9kbEhUMFZ6N2t2V05pUHZnMnlvTGFWczFudUw4X09yOXlRWnVQUlJqZHVGQk42QXg5UGQyX0R4d0pXZEVUd1B3YlBLTUpxR1doeXFQQzZMc1hKZWx1MHY4bng5eUowT0NocHg5c0liSFdDeUR5YWRwXzNfVG9kS2dfOFhMeGk3RGRETGdPY3oyOE9rcS1zQlVJQkpEbjNtYWw4c0tyRk5HX3ZySFRDdnU5M05Sd0xtWEFYZUFjMm1UaXNCcDNXZGdiNHhvRURBRGs0QVdlbG5rSDNFc1BNMzQwemlDM2JXTTlVQU84NW81NjBWNEppWi1xQ08zZHlqSVc5RVlPVGNOdlpVTGxrN2oxQkU?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/
+[STATUS] SKIP (Score: 0)
+---
+[평가 오류] https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/
+[STATUS] SKIP (Score: Scrape Error)
+---

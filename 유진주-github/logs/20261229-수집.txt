@@ -1,0 +1,34 @@
+[수집 파이프라인 실행] 2026-12-29 13:29:32
+---
+[TITLE] 2027년 AI는 어디로 향하는가?…스스로 진화하는 지능, 재편되는 산업, 시험대에 오른 인간의 통제권 - 인공지능신문
+[LINK] https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HUmZEWlYxVzNaeW00Nk5BM1V4UzBCWjI0eFF3Y1Zic2FuZGZZRVdUMDBtemlLQ1FJNFFieDBRem9oZFBKc1VXaVRSci01RVhacnIxMEJSal9DM1pub0xodjROd2tLcWc?oc=5
+[PUBLISHED] Sat, 26 Dec 2026 00:56:51 GMT
+[SUMMARY]
+2027년 AI는 어디로 향하는가?…스스로 진화하는 지능, 재편되는 산업, 시험대에 오른 인간의 통제권&nbsp;&nbsp;인공지능신문
+---
+[TITLE] 데이비드 색스 “앤트로픽은 가장 위험한 초지능 기업”···에픽게임즈 CEO도 AI 통제 위험 경고 - Benzinga
+[LINK] https://news.google.com/rss/articles/CBMi0wJBVV95cUxNTkRVbGk4MEdnaHdpa2cxQ1NHZk5nUDc4TUpWWjh4S0c0S1RnUnF6aUNXdEFhZjdFX0V2b1ZDcGpzc1JiVkdyUl9kbEhUMFZ6N2t2V05pUHZnMnlvTGFWczFudUw4X09yOXlRWnVQUlJqZHVGQk42QXg5UGQyX0R4d0pXZEVUd1B3YlBLTUpxR1doeXFQQzZMc1hKZWx1MHY4bng5eUowT0NocHg5c0liSFdDeUR5YWRwXzNfVG9kS2dfOFhMeGk3RGRETGdPY3oyOE9rcS1zQlVJQkpEbjNtYWw4c0tyRk5HX3ZySFRDdnU5M05Sd0xtWEFYZUFjMm1UaXNCcDNXZGdiNHhvRURBRGs0QVdlbG5rSDNFc1BNMzQwemlDM2JXTTlVQU84NW81NjBWNEppWi1xQ08zZHlqSVc5RVlPVGNOdlpVTGxrN2oxQkU?oc=5
+[PUBLISHED] Mon, 28 Dec 2026 07:55:17 GMT
+[SUMMARY]
+데이비드 색스 “앤트로픽은 가장 위험한 초지능 기업”···에픽게임즈 CEO도 AI 통제 위험 경고&nbsp;&nbsp;Benzinga
+---
+[TITLE] AI’s gift to workers in 2027 could be more security holes to patch
+[LINK] https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/
+[PUBLISHED] Mon, 28 Dec 2026 22:30:28 +0000
+[SUMMARY]
+AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.
+---
+[TITLE] Can a word-guessing game keep AI under control?
+[LINK] https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/
+[PUBLISHED] Mon, 28 Dec 2026 21:27:00 +0000
+[SUMMARY]
+Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.
+---
+[TITLE] When OpenAI ships your roadmap: 5 lessons for AI founders in 2027
+[LINK] https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/
+[PUBLISHED] Mon, 28 Dec 2026 20:33:01 +0000
+[SUMMARY]
+As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.
+---
+[수집 오류] https://venturebeat.com/category/ai/feed/ - 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/
+---
