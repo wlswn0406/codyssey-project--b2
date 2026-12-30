@@ -1,0 +1,19 @@
+[LINK] https://news.google.com/rss/articles/CBMiakFVX3lxTE5mXzA4NWU2S0NCVHlxdDU5czRSTmlINVNpY2NsdFF0Mjh2b1BzZG5nQWVGVVhsYkVKNk1SMUJhQUxfMVd5M3dhQUlZWnoxVnJvWVpIcUhXUWM2TTI5dzZjc3RVNXlPeE5Sc0E?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/
+[STATUS] SKIP (Score: 0)
+---
+[평가 오류] https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/
+[STATUS] SKIP (Score: Scrape Error)
+---
+[평가 오류] https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/ - 본문 스크래핑 실패
+---
+[LINK] https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/
+[STATUS] SKIP (Score: Scrape Error)
+---
