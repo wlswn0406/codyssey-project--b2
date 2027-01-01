@@ -1,0 +1,9 @@
+[LINK] https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXNV8xRlVtSGd0RTVobmlXRklaSm5ZTGptNGJ3c1BZVWpkMmVPTXl1Rk4wbW9rd2txdC1mWm9FSjEwNklhWXRYcnBoV1FvaHB1WUtJTlJFLVg4dlpIU1E?oc=5
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/
+[STATUS] SKIP (Score: 0)
+---
+[LINK] https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/
+[STATUS] SKIP (Score: 0)
+---

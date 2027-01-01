@@ -1,0 +1,22 @@
+[수집 파이프라인 실행] 2027-01-01 12:21:50
+---
+[TITLE] 국립금오공과대학교 화학소재공학부 배근열 교수 연구팀, ‘AI 기반 전해질 설계’로 차세대 인공지능 반도체 난제 해결 - 구미일보
+[LINK] https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXNV8xRlVtSGd0RTVobmlXRklaSm5ZTGptNGJ3c1BZVWpkMmVPTXl1Rk4wbW9rd2txdC1mWm9FSjEwNklhWXRYcnBoV1FvaHB1WUtJTlJFLVg4dlpIU1E?oc=5
+[PUBLISHED] Thu, 31 Dec 2026 12:07:28 GMT
+[SUMMARY]
+국립금오공과대학교 화학소재공학부 배근열 교수 연구팀, ‘AI 기반 전해질 설계’로 차세대 인공지능 반도체 난제 해결&nbsp;&nbsp;구미일보
+---
+[TITLE] AI is coming up with math that even experts find strange
+[LINK] https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/
+[PUBLISHED] Thu, 31 Dec 2026 19:27:58 +0000
+[SUMMARY]
+AI may be coming up with ideas of its own now, including a strange new kind of math.
+---
+[TITLE] The AI graveyard: a running list of projects and startups that didn’t make it
+[LINK] https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/
+[PUBLISHED] Thu, 31 Dec 2026 18:30:00 +0000
+[SUMMARY]
+From Apple's repeatedly delayed Siri AI to OpenAI's messy "super app" launch, here's a look at the AI projects that shut down or missed expectations.
+---
+[수집 오류] https://venturebeat.com/category/ai/feed/ - 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/
+---
