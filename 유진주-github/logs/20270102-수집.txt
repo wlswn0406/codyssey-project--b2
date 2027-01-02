@@ -1,0 +1,28 @@
+[수집 파이프라인 실행] 2027-01-02 11:58:23
+---
+[TITLE] 인공지능은 무엇을 학습했는가?…2027년 AI 데이터 투명성이 새로운 경쟁력이 된다 - 인공지능신문
+[LINK] https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zak9jTXZCZk5McTF4MlpHSXBScklaZEp0Y1FxQU51YVdTSEJONVJtSWRnYWZoSXExaEMwMnluUkxka0Y3Wlg3RjRkUTFSNmZwSHZ4WW52NGk4a093NWZTcGpXUEU4OXc?oc=5
+[PUBLISHED] Wed, 30 Dec 2026 08:00:00 GMT
+[SUMMARY]
+인공지능은 무엇을 학습했는가?…2027년 AI 데이터 투명성이 새로운 경쟁력이 된다&nbsp;&nbsp;인공지능신문
+---
+[TITLE] SpaceX Super Intelligence, API 요금 50% 할인과 함께 Grok 5 베타 공개 - Unite.AI
+[LINK] https://news.google.com/rss/articles/CBMilAFBVV95cUxNNjVZQkttcEZ1QU5pWGN0TGlaX2lORllJcGNaQWFwX1d1SHFWRDRGSDBua1JCekZDVW5oQWRDbUZydFFfOVItTW5aTW1TZEVPU0o2RVRNdjI5a1c0R1B0QXY5M015QlMteU5oQ1oxcm9xQ3B6d1hGMVowQnZXZUZ2SXgyMl8tcmhMbV8wb082UjhRTXFV?oc=5
+[PUBLISHED] Thu, 31 Dec 2026 21:22:05 GMT
+[SUMMARY]
+SpaceX Super Intelligence, API 요금 50% 할인과 함께 Grok 5 베타 공개&nbsp;&nbsp;Unite.AI
+---
+[TITLE] 미 연방항공청, Air Space Intelligence로부터 무현금 워런트 확보 - Unite.AI
+[LINK] https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcEJicHg1SDI5ZjVQX2I0TGNCb21JVVBSd3NhaGJ6V0JvOVlYb2RsbzQ0NFRPNFJHQkRYWkJBV0dSY0xzU25sWjRRN2lubGx1Nmc0akYzT3RmbXpKTTVPV3kxS3dUTnpkM0ZFT0hBVGxJVl8yUlBLbDdLa01RNWNuLW9Mckp0VHRQ?oc=5
+[PUBLISHED] Fri, 01 Jan 2027 00:42:01 GMT
+[SUMMARY]
+미 연방항공청, Air Space Intelligence로부터 무현금 워런트 확보&nbsp;&nbsp;Unite.AI
+---
+[TITLE] How to regain control of your feed if you’re sticking with social media
+[LINK] https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/
+[PUBLISHED] Fri, 01 Jan 2027 18:00:00 +0000
+[SUMMARY]
+Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.
+---
+[수집 오류] https://venturebeat.com/category/ai/feed/ - 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/
+---
